@@ -1,12 +1,12 @@
 {
   "sdk": {
-    "version": "10.0.404",
+    "version": "10.0.405",
     "rollForward": "patch"
   },
   "test": {
     "runner": "Microsoft.Testing.Platform"
   },
   "knightOwl": {
-    "buildImage": "mcr.microsoft.com/dotnet/sdk:10.0.404-noble-aot@sha256:84396789b35a1720bd8868e1061cdc7e6764808a1fa22f79fa8aa30d581a0dbe"
+    "buildImage": "mcr.microsoft.com/dotnet/sdk:10.0.405-noble-aot@sha256:efd4da49cac81404fcf4f22656aeccc810610d32f0a2044c75f503507ac2bebd"
   }
 }
