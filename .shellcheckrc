@@ -4,9 +4,6 @@
 # Default shell dialect
 shell=bash
 
-# Report style-level findings, not only warnings
-severity=style
-
 # Follow source statements to check sourced files
 external-sources=true
 
